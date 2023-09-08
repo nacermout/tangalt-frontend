@@ -1,0 +1,37 @@
+$platinum: #e2e2e2;
+$white: #ffffff;
+$black:#000000;
+$brown: #382017;
+$red: #CE3D31;
+
+@mixin f--red {
+    color: $red;
+}
+
+@mixin bg--platinum {
+    background-color: $platinum;
+}
+
+@mixin f--yellow {
+    color: $yellow;
+}
+
+@mixin bg--yellow {
+    background-color: $yellow;
+}
+
+.f--red { //f pour font
+    @include f--red;
+  }
+
+.bg--charcoal { //f pour font
+    @include bg--charcoal;
+}
+
+.f--yellow{
+    @include f--yellow;
+}
+
+.bg--yellow {
+    @include bg--yellow;
+}

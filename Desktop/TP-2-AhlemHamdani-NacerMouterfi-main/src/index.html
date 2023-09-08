@@ -1,0 +1,410 @@
+
+
+
+<!DOCTYPE html>
+<html lang="fr" data-theme="cupcake">
+  <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="js/menu.js" defer></script>
+        <script src="js/carousel.js" defer></script>
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@3.2.1/dist/full.css" rel="stylesheet" type="text/css">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="./TW-ELEMENTS-PATH/dist/js/index.min.js" defer></script>
+        <script src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js" defer ></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+        <link rel="stylesheet" href="style.css" type="text/css">
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js" defer></script>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Garamond&family=Shrikhand&display=swap" rel="stylesheet">
+        <script src="https://cdn.tailwindcss.com"></script>
+        <title>Les chroniques de Narnia</title>
+        <body class="container mx-auto">
+          <nav class="p-5  bg-red-600 shadow md:flex md-items-center md:justify-between">
+            
+            <div class="navbar bg-base-100">
+              <div class="flex-1">
+                <a class="text-1 hover:bg-red-500 duration-500 flex items-center" href="index.html">
+                  <img class="h-10 inline" src="./images/narnia-logo.png" alt="narnia-logo">
+                </a>
+              </div>
+              <div class="flex-none">
+                <ul class="menu menu-horizontal px-1">
+                  <li class="mx-4 my-5 md:my-0 flex items-center">
+                    <a class="text-1 hover:bg-red-500 duration-500 flex items-center" href="index.html">ACCUEIL</a>
+                  </li>
+                  <li class="mx-4 my-5 md:my-0 flex items-center">
+                    <a class="text-1 hover:bg-red-500 duration-500 flex items-center" href="tournage.html"> TOURNAGE</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+        </nav>
+        
+
+        <div class="container flex flex-col lg:flex-row sm:backdrop-grayscale-0 mx-auto my-5">
+          
+          <div class=" card  md:col-span-6 bg-base-60 shadow-lg">
+            <div class="card-body">
+              <h2 class="text-gray-500  text-center mx-2 text-wrap text-9xl p-3 font-[Roboto] italic">Narnia</h2>
+              <h3 class="color-gray text-5xl px-6 mx-auto font-[garamond]">La chronique magique de tous les temps</h3>
+                  <p class="text-gray-500 text-xl px-3 m-3 ">
+              <p class="first-line:uppercase first-line:tracking-widest
+              first-letter:text-5xl first-letter:font-bold first-letter:text-gray-700
+              first-letter:mr-3 first-letter:float-left mb-3">Quatre enfants, Peter, Susan, Edmund et Lucy Pevensie sont envoyés dans le manoir du professeur Digory Kirke à la campagne pour fuir Londres et les bombardements pendant la Seconde Guerre mondiale. En jouant à cache-cache, Lucy découvre une armoire qui l'emmène, même si elle ne le sait pas encore, dans un autre monde celui de Narnia.</p>
+              <div class="card-actions justify-start">
+                <button class="btn bg-green-500 hover:bg-white text-white hover:text-success">Voir le film</button>
+                <button class="btn  bg-white hover:bg-green-500">Acheter le film</button>
+              </div>
+            </div>
+          </div>
+  
+              
+        
+       
+          <div class="carousel ">
+            <div id="slide1" class="carousel-item object-fit relative w-full">
+              <img src="images/Img-tournage/affiche-film.jpg" class="w-full" alt="image de Susan">
+              <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide1" class="btn btn-circle">❮</a> 
+                <a href="#slide3" class="btn btn-circle">❯</a>
+              </div>
+            </div> 
+            <div id="slide2" class="carousel-item object-fit relative w-full">
+              <img src="images/Susan.jpg" class="w-96" alt="image de Susan">
+              <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide2" class="btn btn-circle">❮</a> 
+                <a href="#slide4" class="btn btn-circle">❯</a>
+              </div>
+            </div> 
+            <div id="slide3" class="carousel-item relative w-full">
+              <img src="images/lucy.jpg" class="w-full"  alt="image du  Narnia">
+              <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide3" class="btn btn-circle">❮</a> 
+                <a href="#slide5" class="btn btn-circle">❯</a>
+              </div>
+            </div> 
+            <div id="slide4" class="carousel-item relative w-full">
+              <img src="images/-Narnia.jpg" class="w-full"  alt="image du  Narnia">
+              <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide4" class="btn btn-circle">❮</a> 
+                <a href="#slide6" class="btn btn-circle">❯</a>
+              </div>
+            </div> 
+            <div id="slide5" class="carousel-item relative w-full">
+              <img src="images/kids-narnia.jpg" class="w-full"  alt="image du  Narnia">
+              <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
+                <a href="#slide3" class="btn btn-circle">❮</a> 
+                <a href="#slide1" class="btn btn-circle">❯</a>
+              </div>
+     
+        </div>
+        </div>
+      </div> 
+<div class="container mx-auto">
+  <hr class="my-5 border-3-red">
+    <!-- Partie II - Image et extraits -->
+    
+<div class="container mx-auto">
+<div class="max-w-2x-l text-center  sm:px-6 lg:py-8 lg:px-4">
+<h2 class="text-4xl font-[garamond] text-center text-white bg-red-500 py-5 ">
+  Images & extraits
+</h2>
+<p class="mt-3 text-lg leading-6 text-gray-500">Quelques images personnages mythiques du film et bande-annonce de la sortie de notre film. </p>
+    <form class="max-w-xl mx-auto flex flex-col mt-3 sm:flex-row">
+      <label for="email" class="sr-only border border-gray-300">Entrer un email</label>
+      <input type="email" id="email" name="email" required class="w-full px-2 py-3 border border-gray-300 placeholder-gray-700 rounded-md" placeholder="Entrer ton email">
+      <button class="p-3 mt-3 border-transparent font-medium rounded-full text-gray-700 bg-green-500 hover:text-green-700 hover:bg-white sm:mt-0 sm:px-5 sm:ml-2">S'inscrire</button>
+    </form>
+</div>
+</div>
+
+      <div class="container grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 px-10 my-5">
+        <div class="shadow-lg">
+              <img src="images/carl-lewis-souvenir.jpg" alt="carl-lewis-souvenir" class="h-80 w-full object-cover">
+        </div>
+        <div class="shadow-lg">
+              <img src="images/espace-tournage-narnia.jpg" alt="espace-tournage-narnia" class="h-80 w-full object-cover">
+        </div>
+        <div class="shadow-lg">
+              <img src="images/Lion-Narnia.jpg" alt="-Narnia" class="h-80 w-full object-cover">
+        </div>
+
+        <!-- Espace Video Youtube -->
+      </div>
+
+      <div class=" container  grid  items-center ">
+        <div class="lg:col-start-3 lg:col-span-8 ms:col-span-1 justify-center">
+             
+              <iframe width="600" height="400" src="https://www.youtube.com/embed/pF2quEzhAhs?controls=0" title="Your video title" allow="accelerometer; autoplay; encrypted-media;" allowfullscreen></iframe>
+
+        </div>
+      </div> 
+
+    <!-- Ligne horizontale  -->
+    <hr class="my-5 border border-red-500">
+    <!-- Partie III - Présentations des acteurs -->
+    <div class="container grid  grid-cols-1 sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-1 px-10  mx-auto p-10 m-2">
+      <h2 class="text-4xl font-[garamond] text-center text-white bg-red-500 py-5 ">Présentations des acteurs</h2>
+      
+      <p class="text-gray-700 text-xl px-3 text-center my-5 ">Nos personnages principaux du film <span class="italic">Le Monde de Narnia</span>, à sa chacun touche unique dans l'aventure et du développement de l'intrigue. <br>
+      Également, ces acteurs ont joué des rôles mémorables dans la franchise <span class="italic">Le Monde de Narnia</span>, contribuant à donner vie à cet univers fantastique et à captiver les spectateurs avec leurs performances.</p>
+    </div>
+    <div class="container grid gap-5 grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 px-10 my-2">
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+          <img src="images/lucy.jpg" alt="Lucy Pevensie" class="h-64 w-full object-cover">
+          <h3 class="mt-2 font-bold">Georgie Henley</h3>
+          <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl ">Lucy Pevensie</span> </p>
+          <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+          <p class="text-lg text-gray-500 italic font-[Garamond] mb-5">Lucy Pevensie, la plus jeune des quatre frères et sœurs Pevensie, qui découvre l'entrée du monde magique de Narnia. Georgie Henley a apporté charme et innocence au personnage de Lucy, en incarnant la curiosité et la bravoure de la jeune exploratrice.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+          <img src="images/img-acteurs/William-Moseley.jpg" alt="William Moseley" class="h-64 w-full object-cover">
+          <h3 class="mt-2 font-bold">William Peter Moseley</h3>
+          <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl ">Peter Pevensie</span> </p>
+          <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+          <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> Peter Pevensie, l'aîné des frères et sœurs Pevensie, qui devient le grand roi de Narnia. <br> William Moseley a joué le rôle du leader courageux et protecteur, apportant une présence noble et déterminée au personnage de Peter.</p> 
+        
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+        <img src="images/img-acteurs/Anna-Popplewell.jpg" alt="Anna Popplewell " class="h-64 w-full object-cover">
+        <h3 class="mt-2 font-bold">Anna Popplewell </h3>
+        <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl ">Susan Pevensie</span> </p>
+        <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+        <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> Susan Pevensie, l'une des sœurs Pevensie, qui développe une nature rationnelle et mature au fur et à mesure de l'histoire. <br> Anna Popplewell a incarné avec grâce et intelligence le personnage de Susan, apportant une sagesse et une maturité au sein du groupe des Pevensie.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+          <img src="images/img-acteurs/Liam-John-Neeson.jpg" alt="Liam John Neeson" class="h-64 w-full object-cover">
+          <h3 class="mt-2 font-bold">Liam John Neeson</h3>
+          <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl ">voix d'Aslan</span> </p>
+          <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+          <p class="text-lg text-gray-500 italic font-[Garamond] mb-5">Aslan, le  sacré et puissant qui règne sur Narnia. <br>Liam Neeson a prêté sa voix impressionnante à Aslan, conférant au personnage une autorité bienveillante et une sagesse réconfortante.</p>
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+        <img src="images/img-acteurs/Skandar-Keynes.jpg" alt="Alexander Amin Casper Keynes" class="h-64 w-full object-cover">
+        <h3 class="mt-2 font-bold">Alexander Amin Casper Keynes</h3>
+        <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl "> Edmund Pevensie</span> </p>
+        <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+        <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> le jeune frère Pevensie qui succombe initialement à la tentation de la Sorcière Blanche avant de se racheter. <br> Skandar Keynes a donné vie à l'évolution complexe du personnage d'Edmund, passant de la trahison à la rédemption avec conviction et émotion.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+        <img src="images/img-acteurs/Benjamin-Thomas-Barnes.jpg" alt="Benjamin Thomas Barnes" class="h-64 w-full object-cover">
+        <h3 class="mt-2 font-bold">Benjamin Thomas Barnes  </h3>
+        <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl "> Le Prince Caspian</span> </p>
+        <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+        <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> Prince Caspian, l'héritier du trône de Narnia qui cherche à restaurer la paix et la justice dans le pays. <br> Ben Barnes a donné vie au courageux et déterminé Prince Caspian, apportant une aura de noblesse et de leadership au personnage.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+        <img src="images/img-acteurs/Tilda_Swinton.jpg" alt="Tilda Swinton" class="h-64 w-full object-cover">
+        <h3 class="mt-2 font-bold">Tilda Swinton </h3>
+        <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl "> La Sorcière Blanche</span> </p>
+        <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+        <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> La Sorcière Blanche, une figure maléfique qui a jeté un sort sur Narnia, plongeant le pays dans un hiver éternel. <br> Tilda Swinton a incarné avec brio la froideur et la cruauté de la Sorcière Blanche, créant un antagoniste captivant et redoutable.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+      <div class="text-start border border-gray-200 p-3 shadow-lg">
+        <img src="images/img-acteurs/Edward-John-Izzard.png" alt="Edward John Izzard" class="h-64 w-full object-cover">
+        <h3 class="mt-2 font-bold">Edward John Izzard  </h3>
+        <p class="text-lg text-red-500">Rôle : <span class="italic font-[Garamond] text-xl ">voix de Reepicheep</span> </p>
+        <hr class="w-32 h-1 my-2 bg-red-200 border-0  dark:bg-red-300">
+        <p class="text-lg text-gray-500 italic font-[Garamond] mb-5"> Le Reepicheep, un vaillant rat parlant et chevalier de Narnia. <br> Eddie Izzard a prêté sa voix pleine de verve et d'esprit à Reepicheep, ajoutant une touche d'humour et de bravoure au personnage.</p> 
+          <hr class="mt-auto my-2 ">
+        <div class="mt-auto items-start justify-start">
+          <a href="#" class="mr-2">
+            <i class="fa-brands fa-facebook-f text-xl hover:text-blue-500 "></i> 
+          </a> 
+          <a class="mr-2">
+            <i class="fa-brands fa-twitter text-xl hover:text-blue-500"></i>  
+          </a>
+          <a class="mr-2">
+            <i class="fa-brands fa-instagram text-xl hover:text-blue-500"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="h-px my-3 bg-white border-0">
+</div>
+<div class="container mx-auto">
+  <!-- Partie IV - Trois Cards entre-croisées -->
+  <div>
+    <h2 class="text-4xl font-[garamond] text-center text-white bg-red-500 py-5 ">Quelques avis</h2>
+    
+      <div class="flex flex-col md:flex-row overflow-hidden bg-white border border-gray-200 shadow-xl  mt-4 w-100 mx-2">
+        <!-- media -->
+        <div class="h-64 w-auto md:w-1/2">
+          <img class=" h-full w-full object-cover object-center" src="images/Carl-Lewis.jpg" alt="image de Carl Lewis">
+        </div>
+        <!-- content -->
+        <div class="w-full py-10 px-6 text-gray-800 flex flex-col justify-between">
+          
+          <blockquote class=" italic font-medium text-gray-900 "> 
+          <Span class="font-bold">Le Monde de Narnia</Span> (titre original : The Chronicles of Narnia) est une œuvre littéraire en sept tomes de l'écrivain britannique C. S. Lewis. Elle est considérée comme un classique de la littérature anglo-saxonne pour enfants et est l'œuvre la plus connue de l'auteur. Le titre original peut être traduit littéralement par : Les Chroniques de Narnia, qui est le titre de la série au Québec et au Nouveau-Brunswick, mais était également le titre français de la série en Europe avant la sortie des adaptations cinématographiques de Walt Disney. 
+        </blockquote> 
+        <p><small>Source : Wikipedia</small></p>
+        </div>
+      </div>
+
+      <div class="flex flex-col md:flex-row overflow-hidden bg-white border border-gray-200 shadow-xl  mt-4 w-100 mx-2">
+        <div class="w-full py-10 px-6 text-gray-800 flex flex-col justify-between">
+          
+            <blockquote class=" italic font-medium text-gray-900 "> 
+           
+            Les trois films sortis en salles ont connu un beau succès au box-office, notamment le premier long-métrage,le <span class="italic">Chapitre 1 : Le lion, la sorcière blanche et l'armoire magique</span> , sorti en 2005, qui a récolté plus de 745 mils de dollars au box-office mondial. L'un des producteurs du projet, Mark Gordon, a confirmé que Netflix avait "la capacité de porter l'univers de Narnia à la fois en longs-métrages de qualité, mais aussi en séries originales". Il n'est donc pas impossible d'imaginer que le géant du streaming multiplie les formats et les genres, à la fois projets en live-action et pourquoi pas aussi en animation.  </blockquote> 
+            <p>
+              <small>Jérémy Mingot Télé-Loisirs 03/07/2023</small>
+            </p>   
+        </div>
+        <!-- media -->
+        <div class="h-66 w-auto md:w-1/2">
+          <img class=" h-full w-full object-cover object-center" src="images/narnia-lion.jpg" alt="image de Scene du film de Susan" >
+        </div>
+        <!-- content -->
+      </div>
+
+      <div class="flex flex-col md:flex-row overflow-hidden bg-white border border-gray-200 shadow-xl  mt-4 w-100 mx-2">
+        <!-- media -->
+        <div class="h-64 w-auto md:w-1/2">
+          <img class=" h-full w-full object-cover object-center" src="images/kids-narnia.jpg" alt="image des acteurs et actrices">
+        </div>
+        <!-- content -->
+        <div class="w-full py-10 px-6 text-gray-800 flex flex-col justify-between">
+       
+            <blockquote class=" italic font-medium text-gray-900 "> 
+              L'auteur qui s'adresse à sa nièce : « J’ai écrit cette histoire pour toi ; mais en la commençant, je ne m’étais pas rendu compte que les petites filles grandissent plus vite que les livres. Finalement, tu es déjà trop âgée pour t’intéresser aux contes de fées et quand celui-ci se trouvera imprimé et relié, tu seras plus vieille encore ! Mais un jour viendra où tu seras suffisamment âgée pour recommencer à lire des contes. »
+            </blockquote>
+       
+              <p>
+                <small>C. S. Lewis, Le Monde de Narnia : Tome 2, Le , la Sorcière blanche et l’Armoire magique</small>
+              </p>
+          
+        </div>
+      </div>
+
+</div>
+</div>
+
+<!-- Ligne horizontale  -->
+<hr class="h-px my-3 bg-white border-0">
+<!-- Partie V - Footer -->
+
+
+<footer class="bg-red-500 ">
+        <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="flex mt-4 space-x-5 sm:justify-start sm:mt-0 ">
+        <i class="fa-solid fa-phone text-white"> </i>
+        <p class="font-normal text-white ">00 -1-514-000-0000</p>
+        <i class="fa-regular fa-envelope text-white"></i>
+        <p class="font-normal text-white ">info@cegeptr.qc.ca</p>
+    
+    </div>
+    <hr class="my-6 border-gray-200 sm:mx-auto dark:border-white lg:my-8" >
+    <div class="sm:flex sm:items-center sm:justify-between">
+    <span class="text-sm text-white sm:text-center">© 2023 <a href="https://www.cegeptr.qc.ca/" class="hover:underline">Cégep de Trois-Rivières </a> 
+    </span>
+    <div class="flex mt-4 space-x-5 sm:justify-center sm:mt-0">
+    
+    <a href="#" class="text-white">
+    <p> Ahlem Hamdani & Nacer Mouterfi </p>   
+    </a>  
+    <a href="#" class= "text-white hover:text-cyan-500" aria-label="contact sur FB">
+      <i class="fa-brands fa-facebook-f"></i>   
+    </a>  
+    <a href="#" class=" text-white hover:text-cyan-500" aria-label="contact sur LinkedIn">
+      <i class="fa-brands fa-linkedin-in"></i>  
+    </a>  
+    <a href="#" class=" text-white hover:text-cyan-500" aria-label="contact sur Twitter">
+      <i class="fa-brands fa-twitter"></i>  
+    </a>  
+    <a href="#" class=" text-white hover:text-cyan-500" aria-label="contact sur Instagram">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    </div>
+    </div>
+    </div>
+  </footer>  
+  </body>
+</html>

@@ -1,0 +1,51 @@
+{"version":3,"sourceRoot":"","sources":
+["..\\..\\sass\\style.scss","..\\..\\sass\\theme\\_colors.scss","..\
+\..\\sass\\theme\\_fonts.scss","..\\..\\sass\\_header.scss","..\\..\\sass\\_footer.scss"],
+"names":[],"mappings":";AAKQ;AACA;AACA;ACWR;EAPI,OAHM;;;AAcV;EAPI,kBAXO;;;ACUX;EACI,aAfA;EAgBA,aAJI
+;;;AAcR;EACI,aAxBA;EAyBA;EACA,aAjBI;;;ACTR;EACI,aDFI;ECGJ;EACA,OFJI;AEQJ;AAAA;AAAA;AAAA;AAAA;AAAA;;AA
+HA;EACI;;;ACHJ;EACA;;AACA;EACI;;AAEJ;EACI;;;AAKR;EACI,OHjBK;;;AGoBT;EACI,aFrBA;EEsBA,OHpBI;;;ADOR;EACE,
+kBCRM;EDSN;;;AAGF;EACE;IACE;;;AAQJ;EACE;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA
+;EACA;EACA;EACA;;;AAGF;EACE;EACA;EACA;;;AAGF;EACE,kBClDM;EDmDN,OCjDK;EDkDL,WEhDe;EFiDf,aErDE;EFsDF,aE7CM;EF8
+CN;EACA;EACA;EACA;;AAEA;EACE,OC7DI;ED8DJ,kBC5DG;;;ADgEP;EACE;EACA;EACA,aEtEM;EFuEN,WErDY;EFsDZ,OCvEM;EDwEN,kBC
+tEK;EDuEL;EACA;EACA;;AAEA;EACE,OC5EG;ED6EH,kBC/EI;EDgFJ;;;AAIJ;EACE;;;AAGF;EACE,aE3FI;;;AF8FN;EACE;;AAEA;EACE;E
+ACA;;;AAIJ;EAEE;EAEA;EAEA;EAEA;EAEA;;;AAID;EACC;;;AAGD;EACC","sourcesContent":["@use './theme/colors';\n@use '
+./theme/fonts';\n@use './_header';\n@use './_footer';\n\n@import '/node_modules/tailwindcss/base.css';\n@import 
+'/node_modules/tailwindcss/components.css';\n@import '/node_modules/tailwindcss/utilities.css';\n\nbody {\n  
+background-color: colors.$cream;\n  border: 4px solid rgb(240, 9, 240);\n}\n\n@media (max-width:767px){\n  
+.text__hover--hidden{\n    display: none;\n  }\n//   .movie__pic{\n//   display: none;\n// }\n\n}\n\n.screen-reader-text
+ {\n  border: 0;\n  clip: rect(1px, 1px, 1px, 1px);\n  clip-path: inset(50%);\n  height: 1px;\n  margin: -1px;\n  
+ overflow: hidden;\n  padding: 0;\n  position: absolute;\n  width: 1px;\n  word-wrap: normal !important;\n}\n\n.label
+ --hidden {\n  position: absolute;\n  left: -9999px; //lol \n  top: auto;\n  width: 1px;\n  height: 1px;\n  overflow: 
+ hidden;\n}\n\nselect {\n  appearance: unset;\n  -webkit-appearance: none;\n  -moz-appearance: none;\n}\n\n.select--btn 
+ {\n  background-color: colors.$white;\n  color: colors.$black;\n  font-size: fonts.$font-size--min;\n  font-family: fonts
+ .$p;\n  font-weight: fonts.$ultra;\n  border: .25rem solid colors.$black;\n  margin: 1rem;\n  text-align: center;\n 
+ padding: .5rem 2rem;\n\n  &:hover {\n    color: colors.$white;\n    background-color: colors.$black;\n  }\n}\n\nbutton.
+ form--btn {\n  padding: 0.25rem 3.5rem;\n  margin: 1rem;\n  font-family: fonts.$tonic;\n  font-size: fonts.$font-size;\n 
+ color: colors.$white;\n  background-color: colors.$black;\n  border: 0 solid;\n  display: flex;\n  place-items: center;\n\n 
+ &:hover {\n    color: colors.$black;\n    background-color: colors.$white;\n    border: .25rem solid colors.$black;\n  }\n}
+ \n\n.streaming a img:hover {\n  filter: invert(41%) sepia(58%) saturate(1039%) hue-rotate(324deg) brightness(78%) contrast
+ (110%);\n}\n\n.title__sub {\n  font-family: fonts.$sub;\n}\n\n.pic__shadow{\n  box-shadow: 10px 10px 1px 1px rgba(
+ 0, 0, 0, 0.9);\n\n  &--4{\n    width: 100%;\n    height: 100%;\n  }\n}\n\n.container-fluid {\n\n  width: 100%;\n \n 
+ padding-right: 15px;\n \n  padding-left: 15px;\n \n  margin-right: auto;\n \n  margin-left: auto;\n \n }\n\n
+ .text__hover--hidden{\n  display: none;\n }\n\n .sectionPhoto{\n  height: 1200px;  //temporaire\n }\n",
+ "$yellow: #E5A33F; \n$sky: #b0d8df;\n$cream: #FEF6D6;\n$white: #ffffff;\n$charcoal: #2B2F2E;\n$black:#000000;\n$brown:
+ #382017;\n$red: #CE3D31;\n$caramel: #9B6112;\n\n@mixin f--caramel {\n    color: $caramel;\n}\n\n@mixin bg--charcoal {\n  
+ background-color: $charcoal;\n}\n\n.f--caramel { //f pour font\n    @include f--caramel;\n  }\n\n.bg--charcoal
+ { //f pour font\n    @include bg--charcoal;\n}","$h: \"itc-benguiat\", sans-serif;\n$sub: \"hoosier-daddy\", sans-serif;
+ // celui là pour le h2 de \"images et extraits\"\n$tonic: \"rama-slab-e\", sans-serif;\n$p: \"yrsa\",
+ sans-serif;\n\n$font-size: 1.5rem;\n$font-size--max: 2.5rem;\n$font-size--min: 1rem;\n$font-size--increment: 
+ 0.25rem;\n\n$regular: 400;\n$bold: 700;\n$ultra: 900;\n\n%h{\n    font-family: $h;\n    
+ font-weight: $ultra;\n}\n\n@for $i from 1 through 4 {\n  $font-size: $font-size--max - ($i - 1) * 
+ $font-size--increment;\n  h#{$i} {\n    @extend %h;\n  }\n}\n\np{\n    font-family: $p;\n    font-size: 1rem;\n    
+ font-weight: $ultra;\n}","@use './theme/colors';\n@use './theme/fonts';\n\nnav ul li{\n    font-family: fonts.$tonic;\n   
+ font-size: 1.5rem;\n    color: colors.$cream;\n    &:hover{\n        opacity:0.8;\n    }\n  
+ /*& a img{ //dépend de quelles icônes on utilise\n        
+ filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(214deg) brightness(106%) contrast(106%);\n    
+ &:hover{\n            filter: invert(60%) sepia(99%) saturate(329%) hue-rotate(354deg) brightness(96%) 
+ contrast(86%);\n        }\n    }*/\n}","@use './theme/colors';\n@use './theme/fonts';\n\n\nfooter{\n   
+ & .social, a img{\n    filter: invert(60%) sepia(99%) saturate(329%) hue-rotate(354deg) brightness(96%)
+ contrast(86%);\n    &:hover{\n        filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(214deg)
+ brightness(106%) contrast(106%);\n    }\n    & .social a:hover{\n        opacity:0.8;\n    }\n    }\n}\n\nfooter h3{\n  
+ color: colors.$yellow;\n}\n\nfooter{\n    font-family: fonts.$h;\n    color: colors.$cream;\n}"]}
+ 
+

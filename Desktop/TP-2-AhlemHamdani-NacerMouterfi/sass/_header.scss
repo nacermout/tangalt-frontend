@@ -1,0 +1,12 @@
+@use './theme/colors';
+@use './theme/fonts';
+
+nav ul li{
+    font-family: fonts.$tonic;
+    font-size: 1.5rem;
+    color: colors.$red;
+    &:hover{
+        opacity:0.8;
+    }
+    
+}
